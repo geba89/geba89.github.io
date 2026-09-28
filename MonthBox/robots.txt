@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geba89.github.io/MonthBox/sitemap.xml

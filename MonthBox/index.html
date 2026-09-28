@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonthBox – Simple Monthly Budget Planner for iPhone</title>
+
+    <!-- SEO -->
+    <meta name="description" content="MonthBox shows exactly how much you have left to spend this month. Track income, bills and spending, check off bills as you pay them, and keep your data private. Free to start, no bank linking.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://geba89.github.io/MonthBox/">
+
+    <!-- Browser UI color (light & dark) -->
+    <meta name="theme-color" content="#f6f8fc" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+
+    <!-- Smart App Banner: add this once MonthBox is live (replace with the real App Store ID)
+    <meta name="apple-itunes-app" content="app-id=6756750726">
+    -->
+
+    <!-- Open Graph (iMessage, WhatsApp, Slack, Facebook...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://geba89.github.io/MonthBox/">
+    <meta property="og:title" content="MonthBox – Know exactly what's left to spend this month">
+    <meta property="og:description" content="A simple, private monthly budget planner for iPhone. No bank linking, no ads, free to start.">
+    <meta property="og:image" content="https://geba89.github.io/MonthBox/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="MonthBox">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MonthBox – Know exactly what's left to spend this month">
+    <meta name="twitter:description" content="A simple, private monthly budget planner for iPhone. No bank linking, no ads, free to start.">
+    <meta name="twitter:image" content="https://geba89.github.io/MonthBox/images/og-image.png">
+
+    <!-- Icons (relative paths - the site lives in the /MonthBox/ folder on GitHub Pages) -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="assets/site.css">
+    <script src="assets/site.js" defer></script>
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "MonthBox",
+        "description": "A simple monthly budget planner for iPhone. Add your income, track bills and spending, check off bills as you pay them and see how much you have left. Privacy first - all data is stored on your device.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "iOS 17 or later",
+        "url": "https://geba89.github.io/MonthBox/",
+        "image": "https://geba89.github.io/MonthBox/images/app-icon-512.png",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free to use. Optional Premium: $2.99/month, $19.99/year or $49.99 once."
+        },
+        "featureList": [
+            "See how much you have left to spend this month",
+            "Fixed monthly bills that repeat automatically",
+            "Check off bills as you pay them",
+            "Home screen widget",
+            "Savings goals and debt payoff planner (Premium)",
+            "Bill reminders and budget alerts (Premium)",
+            "Analytics, insights, custom categories and CSV/PDF export (Premium)",
+            "No bank linking, no ads, no tracking"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html">
+                <img src="images/app-icon-256.png" alt="" width="34" height="34">
+                MonthBox
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a class="nav-optional" href="#features">Features</a>
+                <a class="nav-optional" href="#pricing">Pricing</a>
+                <a href="faq.html">FAQ</a>
+                <a href="support.html">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ============================== HERO ============================== -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <img src="images/app-icon-256.png" alt="" width="22" height="22">
+                        Monthly budget planner for iPhone
+                    </p>
+                    <h1>Know exactly what's <span class="gradient-text">left to spend</span> this month.</h1>
+                    <p class="lead">MonthBox keeps your income, bills and spending in one simple box. Check off bills as you pay them and always see what's left &ndash; without linking a bank account.</p>
+
+                    <div class="cta-row" id="download">
+                        <a class="btn btn-store" data-app-store-link aria-disabled="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+                            <span data-label><small>Coming soon to the</small>App Store</span>
+                        </a>
+                        <a class="btn btn-secondary" href="#how">See how it works</a>
+                    </div>
+
+                    <ul class="trust-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Free to start</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No bank linking</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No ads or tracking</li>
+                    </ul>
+                </div>
+
+                <!-- CSS-only phone mockup of the MonthBox dashboard -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="phone">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span>100%</span></div>
+                            <p class="phone-title">Budget</p>
+
+                            <div class="mock-hero">
+                                <div class="mock-row"><span>Left to spend</span><span class="mock-badge">On track</span></div>
+                                <div class="mock-amount">$1,847.23</div>
+                                <div class="mock-bar"><span style="width: 58%"></span></div>
+                                <div class="mock-caption">58% of income spent · $912 left after pending bills</div>
+                                <div class="mock-stats">
+                                    <div><small>Income</small><b>$4,400</b></div>
+                                    <div><small>Paid</small><b>$2,553</b></div>
+                                    <div><small>Pending</small><b>$935</b></div>
+                                </div>
+                            </div>
+
+                            <div class="mock-card">
+                                <div class="mock-card-title">Upcoming Bills</div>
+                                <div class="mock-bill">
+                                    <span class="mock-icon" style="--c: #2563eb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+                                    <div><b>Electricity</b><small class="warn">Due tomorrow</small></div>
+                                    <span class="mock-amt">$64</span><span class="mock-pay">Pay</span>
+                                </div>
+                                <div class="mock-bill">
+                                    <span class="mock-icon" style="--c: #7c3aed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg></span>
+                                    <div><b>Internet</b><small>Due in 4 days</small></div>
+                                    <span class="mock-amt">$45</span><span class="mock-pay">Pay</span>
+                                </div>
+                                <div class="mock-bill">
+                                    <span class="mock-icon" style="--c: #dc2626"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+                                    <div><b>Car Loan Payment</b><small>Due on the 25th</small></div>
+                                    <span class="mock-amt">$202</span><span class="mock-pay">Pay</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================ FEATURES ============================ -->
+        <section class="section" id="features" aria-labelledby="features-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="kicker">Features</span>
+                    <h2 id="features-title">Everything your month needs. Nothing it doesn't.</h2>
+                    <p>No budgeting theory, no spreadsheets. Just your money for this month, clearly laid out.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="card">
+                        <div class="icon-tile" style="--c: #2563eb" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"/><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg>
+                        </div>
+                        <h3>See what's left, instantly</h3>
+                        <p>Your dashboard shows what you have left to spend, what's already paid and what's still pending &ndash; updated the moment you check something off.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-tile" style="--c: #0891b2" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg>
+                        </div>
+                        <h3>Bills that repeat themselves</h3>
+                        <p>Add rent, subscriptions and utilities as fixed bills once. They appear every month, ready to be paid &ndash; even if you skip opening the app for a while.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-tile" style="--c: #ea580c" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                        </div>
+                        <h3>Never miss a due date <span class="premium-tag">Premium</span></h3>
+                        <p>Upcoming bills are front and center, and optional reminders arrive in the morning a few days before each bill is due.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-tile" style="--c: #7c3aed" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+                        </div>
+                        <h3>Home screen widget</h3>
+                        <p>See your remaining budget at a glance, without opening the app. Available in three sizes &ndash; and free for everyone.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-tile" style="--c: #16a34a" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        </div>
+                        <h3>Goals &amp; debt payoff <span class="premium-tag">Premium</span></h3>
+                        <p>Save toward goals and see when each debt will be paid off. Paying from your budget updates their progress automatically.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="icon-tile" style="--c: #db2777" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-8"/><path d="M22 20H2"/></svg>
+                        </div>
+                        <h3>Insights &amp; reports <span class="premium-tag">Premium</span></h3>
+                        <p>Spot trends with charts and plain-language insights, use your own categories, and export CSV or PDF reports.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================== HOW IT WORKS ========================== -->
+        <section class="section section-alt" id="how" aria-labelledby="how-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="kicker">How it works</span>
+                    <h2 id="how-title">Set up your month in two minutes</h2>
+                    <p>Then it takes a tap or a swipe to stay on top of it.</p>
+                </div>
+
+                <ol class="steps">
+                    <li class="card">
+                        <h3>Add your income</h3>
+                        <p>Salary, side gigs, benefits. Mark regular income as recurring and it's added automatically every month.</p>
+                    </li>
+                    <li class="card">
+                        <h3>Add bills and spending</h3>
+                        <p>Fixed bills repeat monthly; one-off spending stays in its month. Organize everything with categories.</p>
+                    </li>
+                    <li class="card">
+                        <h3>Check them off as you pay</h3>
+                        <p>Swipe right to pay, left to skip. MonthBox updates what's left right away &ndash; and so does the widget.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============================= WIDGET ============================= -->
+        <section class="section" aria-labelledby="widget-title">
+            <div class="container split">
+                <div>
+                    <span class="kicker">Widget</span>
+                    <h2 id="widget-title">Your budget, right on your Home Screen</h2>
+                    <p>Glance at your phone and know whether that dinner out still fits this month.</p>
+                    <ul class="check-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Updates as soon as you pay a bill</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Small, medium and large sizes</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Starts fresh automatically on the 1st</li>
+                    </ul>
+                </div>
+
+                <div class="widgets" aria-hidden="true">
+                    <div class="widget">
+                        <span class="widget-label">MonthBox</span>
+                        <div>
+                            <small>Left to spend</small>
+                            <div class="widget-amount">$1,847</div>
+                            <div class="mock-bar"><span style="width: 58%"></span></div>
+                            <small>3 unpaid</small>
+                        </div>
+                    </div>
+                    <div class="widget medium">
+                        <div class="widget-col">
+                            <span class="widget-label">MonthBox</span>
+                            <div>
+                                <small>Left to spend</small>
+                                <div class="widget-amount">$1,847.23</div>
+                                <div class="mock-bar"><span style="width: 58%"></span></div>
+                            </div>
+                        </div>
+                        <div class="widget-col">
+                            <span class="widget-stat">Income<b>$4,400</b></span>
+                            <span class="widget-stat">Planned<b>$3,488</b></span>
+                            <span class="widget-stat">Unpaid<b>3 bills</b></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= PRIVACY ============================ -->
+        <section class="section" aria-labelledby="privacy-title" style="padding-top: 0;">
+            <div class="container">
+                <div class="privacy-band">
+                    <span class="kicker" style="color: #7dd3fc;">Privacy first</span>
+                    <h2 id="privacy-title">Your money is your business.</h2>
+                    <p>MonthBox has no servers, no accounts and no analytics. Your financial data stays on your iPhone &ndash; we couldn't look at it even if we wanted to.</p>
+                    <ul class="privacy-points">
+                        <li><b>No bank linking</b><span>You enter what matters. Nobody gets your banking credentials.</span></li>
+                        <li><b>No tracking</b><span>No analytics, ads or third-party SDKs.</span></li>
+                        <li><b>Works offline</b><span>Everything runs on your device.</span></li>
+                        <li><b>Backed up by Apple</b><span>Included in your iCloud or computer backup.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= PRICING ============================ -->
+        <section class="section section-alt" id="pricing" aria-labelledby="pricing-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="kicker">Pricing</span>
+                    <h2 id="pricing-title">Free to start. Premium when you want more.</h2>
+                    <p>The everyday budget is free forever. Premium adds planning tools for goals, debts and deeper insights.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <article class="card price-card">
+                        <h3>Free</h3>
+                        <div class="price">$0 <small>forever</small></div>
+                        <p>Everything you need to run your monthly budget.</p>
+                        <ul>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Budget dashboard with what's left to spend</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Unlimited income, bills and expenses</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Fixed bills that repeat every month</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Home screen widget</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Full monthly history</li>
+                        </ul>
+                    </article>
+
+                    <article class="card price-card featured">
+                        <h3>Premium</h3>
+                        <p>Plan ahead and understand your spending.</p>
+                        <div class="price-options">
+                            <div class="price-option"><span>Monthly</span><b>$2.99</b></div>
+                            <div class="price-option"><span>Yearly <span class="save-badge">Save 44%</span></span><b>$19.99</b></div>
+                            <div class="price-option"><span>Lifetime (pay once)</span><b>$49.99</b></div>
+                        </div>
+                        <ul>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Everything in Free</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Savings goals &amp; debt payoff planner</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Bill reminders &amp; budget alerts</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Analytics &amp; smart insights</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Custom categories with your own icons</li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>CSV &amp; PDF export</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <p class="fine-print">Prices in US dollars &ndash; your local price is shown in the App Store before you buy. Subscriptions renew automatically and can be cancelled anytime in your Apple ID settings.</p>
+            </div>
+        </section>
+
+        <!-- =============================== FAQ =============================== -->
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <div class="narrow">
+                <div class="section-head">
+                    <span class="kicker">FAQ</span>
+                    <h2 id="faq-title">Good questions</h2>
+                </div>
+
+                <div class="faq-list">
+                    <details>
+                        <summary>Do I need to link my bank account?</summary>
+                        <div><p>No. MonthBox is manual by design: you add your income and bills yourself. It never asks for banking credentials and has no way to access your accounts.</p></div>
+                    </details>
+                    <details>
+                        <summary>Is MonthBox really free?</summary>
+                        <div><p>Yes. The budget dashboard, bills, income, the widget and your monthly history are free forever. Premium is optional and adds goals, debt payoff, reminders, insights, custom categories and exports.</p></div>
+                    </details>
+                    <details>
+                        <summary>Does it sync between my devices?</summary>
+                        <div><p>Not yet &ndash; syncing between devices is on the roadmap. Your MonthBox data is included in your iPhone's iCloud or computer backup, so it comes along when you move to a new iPhone.</p></div>
+                    </details>
+                    <details>
+                        <summary>Where is my data stored?</summary>
+                        <div><p>Only on your device. MonthBox has no servers and no accounts, and it doesn't use analytics or ads.</p></div>
+                    </details>
+                </div>
+
+                <p style="text-align: center; margin-top: 28px;"><a href="faq.html">See all questions &rarr;</a></p>
+            </div>
+        </section>
+
+        <!-- ============================ FINAL CTA ============================ -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div class="cta-band">
+                    <h2>Start your first month in two minutes.</h2>
+                    <p>Free to download. No account, no bank linking &ndash; just a clear view of your money.</p>
+                    <div class="cta-row">
+                        <a class="btn btn-store" data-app-store-link aria-disabled="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+                            <span data-label><small>Coming soon to the</small>App Store</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p style="margin: 0;">&copy; <span data-year>2026</span> MonthBox &middot; Made with care by an independent developer.</p>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="faq.html">FAQ</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
